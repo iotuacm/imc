@@ -1,0 +1,13 @@
+{
+  "name": "servidor-imc",
+  "version": "1.0.0",
+  "description": "Servidor para calcular IMC",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
